@@ -214,4 +214,8 @@ If you would like to improve the project, feel free to fork the repository and s
 
 ---
 
+<<<<<<< Updated upstream
 **RozgarNow – Bringing Local Opportunities Closer to the People Who Need Them.**
+=======
+**RozgarNow – Bringing Local Opportunities Closer to the People Who Need Them.**
+>>>>>>> Stashed changes
