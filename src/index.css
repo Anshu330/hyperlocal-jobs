@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+    background-color: #FAF9F6;
+    color: #1C1917;
+  }
+}
+
+@keyframes voice-pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.45);
+  }
+  70% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 18px rgba(234, 88, 12, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(234, 88, 12, 0);
+  }
+}
+
+@keyframes mic-ripple {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.animate-voice-pulse {
+  animation: voice-pulse 2.2s infinite;
+}
+
+.animate-mic-ripple {
+  animation: mic-ripple 1.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+/* Leaflet map container z-index fix so modals appear above map */
+.leaflet-container {
+  z-index: 10 !important;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+}
